@@ -1,0 +1,1 @@
+Metric/Imperial Unit Converter is a simple, responsive web application that allows users to convert between metric and imperial units for length, volume, and mass. Built with HTML, CSS, and JavaScript, it provides a clean, intuitive interface for quick and accurate conversions.
